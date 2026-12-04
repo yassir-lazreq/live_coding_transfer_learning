@@ -1,5 +1,9 @@
 # Transfer Learning avec ResNet50 et GoogLeNet
 
+## Overview
+
+Images resized to 224×224, pretrained backbones frozen, only classification heads trained; compares accuracy, parameter counts, and training time, with automatic GPU/CPU detection.
+
 Ce projet compare deux modèles préentraînés sur ImageNet :
 
 - **ResNet50**
